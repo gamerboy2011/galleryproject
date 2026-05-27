@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArtGallery</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <div class="logo">
+            ArtGallery
+        </div>
+
+        <nav class="menu">
+            <a href="#">Kezdőlap</a>
+            <a href="#">Kiállítások</a>
+            <a href="#">Művészek</a>
+            <a href="#">Kapcsolat</a>
+        </nav>
+
+        <!-- Hamburger ikon mobilra -->
+        <div class="hamburger">
+            ☰
+        </div>
+
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>Fedezd fel a művészet világát!</h1>
+
+            <p>
+                Kortárs alkotások, különleges kiállítások,
+                inspiráló terek.
+            </p>
+
+            <button>Kiállítások megtekintése</button>
+
+        </div>
+
+    </section>
+
+    <!-- INFORMÁCIÓS KÁRTYÁK -->
+    <section class="info-section">
+
+        <div class="info-card">
+            <h2>Modern kiállítások</h2>
+            <p>Inspiráló kortárs tárlatok.</p>
+        </div>
+
+        <div class="info-card">
+            <h2>Kortárs művészek</h2>
+            <p>Tehetséges alkotók bemutatása.</p>
+        </div>
+
+        <div class="info-card">
+            <h2>Online galéria</h2>
+            <p>Nézd meg alkotásainkat online.</p>
+        </div>
+
+    </section>
+
+    <!-- SZŰRŐ -->
+    <section class="filter-section">
+
+        <select id="categoryFilter">
+            <option value="Összes">Összes</option>
+            <option value="Festmény">Festmény</option>
+            <option value="Szobor">Szobor</option>
+            <option value="Fotó">Fotó</option>
+            <option value="Digitális művészet">Digitális művészet</option>
+        </select>
+
+    </section>
+
+    <!-- GALÉRIA -->
+    <section class="gallery" id="gallery">
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
